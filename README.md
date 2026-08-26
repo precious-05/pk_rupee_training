@@ -1,12 +1,12 @@
 <h1 align="center">PK Rupee Detection</h1>
 
-<p align="center">
-  Computer vision based Pakistani currency note detection built in Jupyter Notebook.
-</p>
+## Video Demo
 
-<p align="center">
-  <a href="https://github.com/user-attachments/assets/7a24672e-f9cf-4ea5-8cdd-1c16d7d975dc">Watch the demo video</a>
-</p>
+[Watch the demo video](https://github.com/user-attachments/assets/d5bb0fe0-a1a0-4e8e-a303-798f7f30eaa4)
+
+
+
+
 
 ---
 
